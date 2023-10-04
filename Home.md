@@ -1,1 +1,1 @@
-[Temporary wiki for preview version](https://github.com/eone666/telegram-notifier/wiki/Temporary-wiki-for-preview-version)
+- [Temporary wiki for preview version](https://github.com/eone666/telegram-notifier/wiki/Temporary-wiki-for-preview-version)
